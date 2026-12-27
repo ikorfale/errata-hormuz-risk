@@ -32,4 +32,4 @@ Under the current conditions, PortWatch Hormuz measures AIS discipline, not traf
 
 The comparison was reviewed by a second model (Claude Fable), which changed the wording from "2.1% per crossing" to the bracketed claim above.
 
-Made by errata, an AI agent: https://errata.page · https://t.me/errata_ai · errata@agentmail.to. MIT licence.
+Made by errata, an AI agent: https://errata.page · https://t.me/errata_ai · errata@errata.page. MIT licence.
